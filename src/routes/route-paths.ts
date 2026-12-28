@@ -18,6 +18,7 @@ export const ROUTES = {
   settingsPin: "/settings/pin",
   settingsAbout: "/settings/about",
   settingsAvatar: "/settings/avatar",
+  settingsExport: "/settings/export",
   settingsRecoveryKey: "/settings/recovery-key",
   login: "/login",
   forgotPassword: "/forgot-password",

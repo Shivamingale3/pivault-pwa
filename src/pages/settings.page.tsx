@@ -1,4 +1,5 @@
 import {
+  DownloadIcon,
   GripIcon,
   InfoIcon,
   KeyRoundIcon,
@@ -16,6 +17,7 @@ import { SettingsLayout } from "@/components/modules/settings/settings-layout";
 import { SettingsRow } from "@/components/modules/settings/settings-row";
 import { SignOutDialog } from "@/components/modules/settings/sign-out-dialog";
 import { APP_VERSION } from "@/constants/app-version.constants";
+import { EXPORT_COPY } from "@/constants/export.constants";
 import { ABOUT_COPY, SETTINGS_COPY, SYNC_COPY } from "@/constants/settings.constants";
 import { useAuth } from "@/hooks/use-auth";
 import { useSession } from "@/hooks/use-session";
@@ -84,6 +86,12 @@ export function SettingsPage() {
           }
           icon={<RefreshCwIcon aria-hidden="true" />}
           to={ROUTES.settingsSync}
+        />
+        <SettingsRow
+          title={EXPORT_COPY.title}
+          meta={EXPORT_COPY.rowMeta}
+          icon={<DownloadIcon aria-hidden="true" />}
+          to={ROUTES.settingsExport}
         />
       </SettingsGroup>
       <SettingsGroup label={SETTINGS_COPY.groupApp}>
